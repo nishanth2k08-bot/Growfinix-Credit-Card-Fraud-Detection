@@ -1,0 +1,49 @@
+{
+  "task": "Task 2: Finance - Credit Card Fraud Detection",
+  "total_rows": 50000,
+  "fraud_count": 200,
+  "fraud_percentage": 0.4,
+  "train_before_smote": {
+    "legit": 37350,
+    "fraud": 150
+  },
+  "train_after_smote": {
+    "legit": 37350,
+    "fraud": 9337
+  },
+  "metrics": [
+    {
+      "model": "Isolation Forest",
+      "precision": 0.5,
+      "recall": 0.58,
+      "f1_score": 0.537,
+      "pr_auc": 0.5426,
+      "roc_auc": 0.9805
+    },
+    {
+      "model": "Logistic Reg (No SMOTE)",
+      "precision": 0.9643,
+      "recall": 0.54,
+      "f1_score": 0.6923,
+      "pr_auc": 0.7459,
+      "roc_auc": 0.9892
+    },
+    {
+      "model": "Logistic Reg + SMOTE",
+      "precision": 0.1604,
+      "recall": 0.86,
+      "f1_score": 0.2704,
+      "pr_auc": 0.7132,
+      "roc_auc": 0.9878
+    },
+    {
+      "model": "Random Forest + SMOTE",
+      "precision": 0.5789,
+      "recall": 0.44,
+      "f1_score": 0.5,
+      "pr_auc": 0.5178,
+      "roc_auc": 0.9936
+    }
+  ],
+  "recommended_model": "Logistic Reg (No SMOTE)"
+}
